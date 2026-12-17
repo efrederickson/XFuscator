@@ -50,3 +50,7 @@ Version 1.1
 
 Version 1.0
 - Initial release
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, API, and [VS Code extension](https://github.com/PELock/Lua-Virtualizer-VSCode-Extension).
